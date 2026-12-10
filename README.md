@@ -14,6 +14,7 @@ The public personal website for Ali Safaa Hussein.
 - `sitemap.xml` — XML sitemap for the homepage.
 - `PROFILE_AR.md` — expanded Arabic profile.
 - `PROFILE_EN.md` — expanded English profile.
+- `GITHUB_PROFILE_README.md` — prepared profile README content for the GitHub account repository.
 
 ## Publishing
 The repository is designed for GitHub Pages from the `main` branch and repository root (`/(root)`). The homepage entry point is `index.html`.
