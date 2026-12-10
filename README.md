@@ -1,23 +1,20 @@
-ALI SAFAA HUSSEIN — PUBLIC PORTFOLIO PACKAGE
-=============================================
+# Ali Safaa Hussein — Website package
 
-Included:
-- index.html: bilingual, responsive personal portfolio.
-- CV_EN.md: English CV draft.
-- CV_AR.md: Arabic CV draft.
-- README.md: publishing notes.
+## Files
+- `index.html`: bilingual Arabic/English personal portfolio.
+- `robots.txt`: allows search engine crawling.
+- `sitemap.xml`: sitemap for the GitHub Pages URL.
+- `PROFILE_AR.md`: expanded Arabic profile text.
+- `PROFILE_EN.md`: expanded English profile text.
 
-Free hosting option:
-GitHub Pages supports static HTML sites on GitHub Free public repositories.
-Official documentation:
-https://docs.github.com/en/pages/quickstart
-https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+## Publish on GitHub Pages
+1. Open https://github.com/xcalis/xcalis.github.io
+2. Replace the old `index.html` with this package's `index.html` (upload to repository root).
+3. Upload `robots.txt` and `sitemap.xml` to the root.
+4. Open Settings → Pages.
+5. Select Deploy from a branch → `main` → `/(root)` → Save.
+6. Wait for the deployment to finish, then visit https://xcalis.github.io
 
-Important:
-- A human account owner must create and control the account; do not share passwords or verification codes.
-- A free GitHub Pages site uses a github.io address. A custom domain generally costs money.
-- A public repository and its website are visible to the public. Check all content before publishing.
-- GitHub Pages is for static portfolio sites and is not intended for commercial transactions or SaaS hosting.
-- This package is prepared but NOT published. No hosting account, repository, domain, or public URL has been created.
-- Add public contact details only if you intentionally want them visible.
-- Review project descriptions and update statuses as projects progress.
+## Privacy and accuracy
+This package intentionally does not publish a personal phone number. Use a dedicated public business contact or a contact form only if you are comfortable making it public.
+Project descriptions distinguish ongoing development from released products. Add dates, achievements, certifications, public demos, and personal milestones only when verified.
