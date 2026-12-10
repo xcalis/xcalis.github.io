@@ -1,20 +1,23 @@
-# Ali Safaa Hussein — Website package
+# Ali Safaa Hussein — Personal Website
 
-## Files
-- `index.html`: bilingual Arabic/English personal portfolio.
-- `robots.txt`: allows search engine crawling.
-- `sitemap.xml`: sitemap for the GitHub Pages URL.
-- `PROFILE_AR.md`: expanded Arabic profile text.
-- `PROFILE_EN.md`: expanded English profile text.
+The public personal website for Ali Safaa Hussein.
 
-## Publish on GitHub Pages
-1. Open https://github.com/xcalis/xcalis.github.io
-2. Replace the old `index.html` with this package's `index.html` (upload to repository root).
-3. Upload `robots.txt` and `sitemap.xml` to the root.
-4. Open Settings → Pages.
-5. Select Deploy from a branch → `main` → `/(root)` → Save.
-6. Wait for the deployment to finish, then visit https://xcalis.github.io
+- **Live website:** https://xcalis.github.io/
+- **GitHub:** https://github.com/xcalis
+- **LinkedIn:** https://www.linkedin.com/in/ali-safaa-83281a455/
 
-## Privacy and accuracy
-This package intentionally does not publish a personal phone number. Use a dedicated public business contact or a contact form only if you are comfortable making it public.
-Project descriptions distinguish ongoing development from released products. Add dates, achievements, certifications, public demos, and personal milestones only when verified.
+## Repository files
+- `index.html` — Arabic/English responsive portfolio.
+- `robots.txt` — crawler guidance and sitemap location.
+- `sitemap.xml` — XML sitemap for the website homepage.
+- `PROFILE_AR.md` — expanded Arabic profile.
+- `PROFILE_EN.md` — expanded English profile.
+
+## GitHub Pages
+This repository is intended to publish from the `main` branch and the repository root (`/(root)`). The homepage is `index.html`.
+
+## Search indexing
+The canonical homepage is `https://xcalis.github.io/`. The sitemap is `https://xcalis.github.io/sitemap.xml`. Search engines decide independently when and whether to index pages; submitting a sitemap or requesting indexing does not guarantee inclusion.
+
+## Accuracy and privacy
+Project descriptions distinguish ongoing development from released products. Add credentials, dates, milestones, and measurable achievements only after verifying them. Do not publish private phone numbers, server addresses, passwords, tokens, customer information, or other operational secrets.
